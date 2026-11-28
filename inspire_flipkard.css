@@ -178,3 +178,50 @@
             text-decoration: none;
             color: rgb(4, 196, 244);
         }
+      @media (max-width: 600px) {
+    body {
+        padding: 12px;
+    }
+
+    .ig-card-scene {
+        max-width: 100%;
+        aspect-ratio: 3 / 4; /* O 4 / 5 kung iyon talaga ang gusto mo */
+    }
+
+    .ig-card-face {
+        padding: 14px;
+        border-radius: 18px;
+    }
+
+    .badge {
+        font-size: 0.9rem;
+        margin-bottom: 10px;
+        padding: 4px 10px;
+    }
+
+    .top-right-img {
+        width: 48px;
+        top: 14px;
+        right: 14px;
+    }
+
+    .card-main {
+        margin: 0 0 24px 0;
+    }
+
+    .ig-card-back h1 {
+        font-size: 1.25rem;
+    }
+
+    .ig-card-back p {
+        font-size: 0.95rem;
+        line-height: 1.45;
+        margin: 0 8px;
+        text-align: left;
+    }
+
+    .card-footer {
+        font-size: 0.9rem;
+        gap: 8px;
+    }
+}
