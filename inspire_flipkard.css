@@ -200,11 +200,14 @@
     }
 
     .top-right-img {
-        width: 48px;
+        width: 32px;
         top: 14px;
         right: 14px;
+        z-index: 20;
     }
 
+
+            
     .card-main {
         margin: 0 0 24px 0;
     }
