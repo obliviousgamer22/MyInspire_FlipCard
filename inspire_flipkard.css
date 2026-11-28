@@ -185,7 +185,7 @@
 
     .ig-card-scene {
         max-width: 100%;
-        aspect-ratio: 3 / 4; /* O 4 / 5 kung iyon talaga ang gusto mo */
+        aspect-ratio: 3 / 4; 
     }
 
     .ig-card-face {
@@ -205,8 +205,6 @@
         right: 14px;
         z-index: 20;
     }
-
-
             
     .card-main {
         margin: 0 0 24px 0;
